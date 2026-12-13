@@ -107,7 +107,7 @@ It deploys through **[quectel-rgmii-toolkit](https://github.com/iamromulan/quect
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [QManager RM520N BETA v0.1.19](https://github.com/dr-dolomite/QManager-RM520N/releases/tag/v0.1.19) in [dr-dolomite/QManager-RM520N](https://github.com/dr-dolomite/QManager-RM520N)
+1. 💪 Opened PR [#1](https://github.com/dr-dolomite/sja-website/pull/1) in [dr-dolomite/sja-website](https://github.com/dr-dolomite/sja-website)
 <!--END_SECTION:activity-->
 
 <hr/>
